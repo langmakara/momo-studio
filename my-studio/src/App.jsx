@@ -1,12 +1,12 @@
 import React, { useState, useEffect } from 'react';
 import { getChannelProfile, getProjects, updateProject, deleteProject } from './db';
 import Sidebar from './components/Sidebar';
-import DashboardView from './components/DashboardView';
-import KanbanView from './components/KanbanView';
-import AssetsView from './components/AssetsView';
-import SettingsView from './components/SettingsView';
+import DashboardView from './pages/DashboardView';
+import KanbanView from './pages/KanbanView';
+import AssetsView from './pages/AssetsView';
+import SettingsView from './pages/SettingsView';
 import ProjectDrawer from './components/ProjectDrawer';
-import LoginView from './components/LoginView';
+import LoginView from './pages/LoginView';
 import './App.css';
 
 function App() {
